@@ -47,7 +47,7 @@ Gemini LLM → Answer with Source References
 
 5. Run the application:
 
-   streamlit run streamlit_app.py
+   streamlit run app.py
 
 ## Deployment
 
